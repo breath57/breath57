@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm breath57
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2E9FFF&center=true&vCenter=true&width=600&lines=Golang\Python\Java Backend Developer;Full-Stack+Developer;AI+Agent+Explorer;Problem+Solver" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2E9FFF&center=true&vCenter=true&width=600&lines=Golang+Python+Java+Backend+Developer;Full-Stack+Developer;AI+Agent+Explorer;Problem+Solver" alt="Typing SVG" />
 
 [![Email](https://img.shields.io/badge/Email-breath57%40163.com-blue?style=flat-square&logo=gmail)](mailto:breath57@163.com)
 [![GitHub](https://img.shields.io/badge/GitHub-breath57-181717?style=flat-square&logo=github)](https://github.com/breath57)
