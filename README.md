@@ -39,6 +39,9 @@ class Breath57:
         
         
         self.current_focus = "🎯 AI Agent - Building Intelligent & Efficient Agent Applications"
+
+        # Life
+        self.destined = "Chen Ying 🤗"
 ```
 </details>
 
